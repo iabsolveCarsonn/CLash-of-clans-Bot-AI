@@ -1,2 +1,1 @@
-# Ams-Ams
-All about equals
+ALL PERFECT HANYA ZOOM OUT BAGIAN AWAL
