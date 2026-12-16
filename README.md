@@ -1,1 +1,3 @@
 ALL PERFECT HANYA ZOOM OUT BAGIAN AWAL
+
+Main File : easyocr_bot.py
